@@ -1,0 +1,1 @@
+Add non-hazardous Diwali décor product photos here. Use brand-product_1.png, brand-product_2.png, brand-product_3.png. Then run npm run images:manifest.
